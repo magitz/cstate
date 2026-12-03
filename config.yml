@@ -168,6 +168,9 @@ params:
       category: HiPerGator
     - name: Orange Storage
       category: HiPerGator
+    - name: Open OnDemand
+      category: HiPerGator
+      link: https://ondemand.rc.ufl.edu/
     - name: Website
       description: The main UFIT-RC website (it.ufl.edu/rc).
       category: Uncategorized
