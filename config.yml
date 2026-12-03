@@ -412,3 +412,7 @@ outputFormats:
   svg:
     isPlainText: true
     mediaType: image/svg+xml
+
+caches:
+  images:
+    dir: :cacheDir/images
