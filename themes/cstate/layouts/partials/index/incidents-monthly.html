@@ -1,0 +1,28 @@
+{{ $incidents := partial "incidents-for-archive.html" . }}
+{{ if not $incidents }}
+  <div class="padding"></div>
+  <h3>{{ T "calmBeforeTheStorm" }}</h3>
+  <p>{{ T "noIncidentsDesc" }}</p>
+{{ else }}
+  {{ range ($incidents.GroupByDate "2006-01") }}
+    <div class="padding"></div>
+    <hr>
+    {{ $month := time (printf "%s-01" .Key) }}
+    {{ $anchor := printf "archive-%s" .Key }}
+    <p class="center archive__head" id="{{ $anchor }}">
+      <a href="#{{ $anchor }}" class="no-underline">
+        <strong>{{ $month.Format "January 2006" }}</strong>
+        <small class="faded">({{ len .Pages }})</small>
+      </a>
+    </p>
+    <hr>
+    {{ range .Pages }}
+      {{ .Render "small" }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ $maxAgeYears := .Site.Params.incidentMaxAgeYears | int }}
+{{ if gt $maxAgeYears 0 }}
+  <div class="padding"></div>
+  <div class="center"><small class="faded">{{ i18n "incidentMaxAgeNotice" (dict "MaxAgeYears" $maxAgeYears) }}</small></div>
+{{ end }}

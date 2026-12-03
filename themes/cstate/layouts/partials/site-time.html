@@ -1,0 +1,3 @@
+{{- /* Parse naive strings using Hugo's top-level timeZone, then display in the site zone. */ -}}
+{{- $zone := site.Params.displayTimeZone | default "America/New_York" -}}
+{{- return (time.AsTime . | time.In $zone) -}}
