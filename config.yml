@@ -171,6 +171,8 @@ params:
     - name: Open OnDemand
       category: HiPerGator
       link: https://ondemand.rc.ufl.edu/
+    - name: HiPerGator-RV
+      category: HiPerGator-RV
     - name: Website
       description: The main UFIT-RC website (it.ufl.edu/rc).
       category: Uncategorized
