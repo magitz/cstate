@@ -111,6 +111,14 @@ baseURL: https://example.com
 # BOOLEAN; `true`, `false`
 enableGitInfo: true
 
+############################################################
+# +------------------------------------------------------+ #
+# | magitz: Changes for Eastern time vs UTC              | #
+# +------------------------------------------------------+ #
+############################################################
+# Top-level Hugo setting, not inside params:
+timeZone: America/New_York
+
 
 ############################################################
 # +------------------------------------------------------+ #
@@ -192,9 +200,12 @@ params:
   #
   # dateFormat Default: "January 2, 2006 at 3:04 PM"
   # shortDateFormat Default: "15:04 — Jan 2"
-  dateFormat: Mon, January 2, 2006 at 3:04 PM EST
-  shortDateFormat: 15:04 EST — Jan 2
-
+  # dateFormat: Mon, January 2, 2006 at 3:04 PM EST
+  # shortDateFormat: 15:04 EST — Jan 2
+  # magitz: Merge these into your existing params:
+  displayTimeZone: America/New_York
+  dateFormat: "January 2, 2006 at 3:04 PM MST"
+  shortDateFormat: "15:04 MST — Jan 2"
   # Should relative time (x min ago) be used?
   #
   # IMPORTANT: In the frontmatter, the dates MUST be in
