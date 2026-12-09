@@ -7,8 +7,8 @@ pin: true
 severity: down
 affected:
   - HiPerGator
-    - Blue Storage
-    - HiPerGator SSH
+  - Blue Storage
+  - HiPerGator SSH
   - HiPerGator-RV
 section: issue
 ---
