@@ -276,7 +276,14 @@ params:
   # Default: `false`
   # BOOLEAN; `true`, `false`
   disableIncidentHistory: false
-
+  
+  # Want to enable the uptime histogram?
+  # Set this to `false` for any system you want to disable.
+  #
+  # Default: `true`
+  # BOOLEAN; `true`, `false`
+  enableUptimeHistogram: true
+  
   # Disable dark mode
   #
   # If your OS and browser support the
